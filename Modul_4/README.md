@@ -35,7 +35,7 @@ kNN снизил тестовую RMSE на 24.3%. Наибольший вкла
 
 ## Как запустить
 
-Для проекта использовался Python 3.9.5 x64. Выполните команды в PowerShell из папки `Modul_4/bikesouth-demand-prediction`.
+Для проекта использовался Python 3.9.5 x64. Выполните команды в PowerShell из папки `Modul_4`.
 
 ```powershell
 py -3.9 -m venv .venv
